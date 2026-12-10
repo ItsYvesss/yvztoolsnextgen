@@ -1,6 +1,6 @@
 {
   "productName": "YVZTOOLS NEXTGEN",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "identifier": "com.yvztools.nextgen",
   "build": {
     "beforeDevCommand": "npm run dev -- --port 1420 --strictPort",
